@@ -4,4 +4,9 @@ The neuropsychological framework for cognition is arguably the major research pa
 
 Define Neuropsychology - 
 
-<i>Neuropsychology</i> is a psychology paradigm that <i>attempts</i> to link cognitive functions to biology. <i>Cognitive functions</i> are "the mental action or process of acquiring knowledge and understanding through thought, experience, and the senses" (Oxford dictionary). 
+<i>Cognitive functions</i> are "the mental action or process of acquiring knowledge and understanding through thought, experience, and the senses" (Oxford dictionary). There is a fundamental, ontological problem with defining cognitive functions. ([[ontological]])
+
+
+<i>Neuropsychology</i> is a psychology paradigm that <i>attempts</i> to link cognitive functions to biology. 
+
+==Definitions==
