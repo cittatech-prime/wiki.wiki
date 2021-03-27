@@ -8,7 +8,7 @@ The neuropsychological framework for cognition is arguably the major research pa
 
 **Practice of Neuropsychology**
 
-The primary reference for this is the 1997 <b>Contemporary Approaches to Neuropsychological Assessment</b> (Edited by Goldstein and Incagnoli). The book is a comprehensive review of the history and current issues with practice c. 1997. It reviews the two major neuropsychology test batteries: Luria-Nebraska and Halstead-Reitan, and fixed vs individualized (adaptive) testing. 
+The primary reference for this is the 1997 <b>Contemporary Approaches to Neuropsychological Assessment</b> (Edited by Goldstein and Incagnoli). The book is a comprehensive review of the history and current issues with practice c. 1997. It reviews the two major neuropsychology test batteries: Luria-Nebraska and Halstead-Reitan, and fixed vs individualized (aka adaptive, flexible, process approach) testing. 
 
 **Lesion studies**
 
