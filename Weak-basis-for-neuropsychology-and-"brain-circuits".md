@@ -8,7 +8,11 @@ The neuropsychological framework for cognition is arguably the major research pa
 
 **Practice of Neuropsychology**
 
-The primary reference for this is the 1997 <i>Contemporary Approaches to Neuropsychological Assessment</i> (Edited by Goldstein and Incagnoli). The book is a comprehensive review of the history and current issues with practice c. 1997. Major themes are: qualitative vs quantitative and fixed vs flexible (aka process theory) assessments, and modular vs distributed (holistic brain) systems. These topics are necessarily independent. 
+The primary reference for this is the 1997 <i>Contemporary Approaches to Neuropsychological Assessment</i> (Edited by Goldstein and Incagnoli). The book is a comprehensive review of the history and current issues with practice c. 1997. Major themes are: 
+* qualitative vs quantitative and 
+* fixed vs flexible (aka process theory) assessments, and 
+* modular vs distributed (holistic brain) systems
+These topics are necessarily independent. 
 
 
 It reviews the two major neuropsychology test batteries: Luria-Nebraska and Halstead-Reitan, and fixed vs individualized (aka adaptive, flexible, process approach) testing. 
