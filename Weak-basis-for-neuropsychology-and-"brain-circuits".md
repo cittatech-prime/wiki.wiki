@@ -13,7 +13,7 @@ The primary reference for this is the 1997 <i>Contemporary Approaches to Neurops
 * fixed vs flexible (aka process theory) assessments, and 
 * modular vs distributed (holistic brain) systems
 
-These topics are necessarily independent. Elbert W Russel suggests that the common <i>underlying dichotomy is hypothesis-testing vs pattern analysis methods</i>.
+These topics are not necessarily independent. Elbert W Russel suggests that the common <i>underlying dichotomy in neuropsychology is hypothesis-testing vs pattern analysis methods</i>. Hypothesis-testing refers to some accepted working model (or theory) of cognition. From this a clinician suggests one hypothesis for the patient and tests it using a theory-specified test ("one-question-one-test approach" according to Russel). This is often followed by additional hypotheses and their tests. Though, as Russel points out, there is no precise algorithmic approach. The hypothesis-approach does not necessarily cover the whole range of cognition for an individual. He further contrasts this to the <i>pattern analysis method</i>. This method is based on test batteries used as a whole to fully describe, <i>cover</i>, some gross-level of brain functioning (typically function- and/or anatomical-space).   
 
 
 
