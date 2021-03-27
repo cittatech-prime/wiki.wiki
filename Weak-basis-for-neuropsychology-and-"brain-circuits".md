@@ -12,7 +12,10 @@ The primary reference for this is the 1997 <i>Contemporary Approaches to Neurops
 * qualitative vs quantitative and 
 * fixed vs flexible (aka process theory) assessments, and 
 * modular vs distributed (holistic brain) systems
+
 These topics are necessarily independent. 
+
+
 
 
 It reviews the two major neuropsychology test batteries: Luria-Nebraska and Halstead-Reitan, and fixed vs individualized (aka adaptive, flexible, process approach) testing. 
