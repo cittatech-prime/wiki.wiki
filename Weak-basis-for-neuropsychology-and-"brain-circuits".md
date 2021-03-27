@@ -13,7 +13,7 @@ The primary reference for this is the 1997 <i>Contemporary Approaches to Neurops
 * fixed vs flexible (aka process theory) assessments, and 
 * modular vs distributed (holistic brain) systems
 
-These topics are necessarily independent. Elbert Russel suggests that the common <i>underlying dichotomy is hypothesis-testing vs pattern analysis methods</i>.
+These topics are necessarily independent. Elbert W Russel suggests that the common <i>underlying dichotomy is hypothesis-testing vs pattern analysis methods</i>.
 
 
 
