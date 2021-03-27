@@ -8,6 +8,7 @@ The neuropsychological framework for cognition is arguably the major research pa
 
 **Practice of Neuropsychology**
 
+The primary reference for this is the 1997 <b>Contemporary Approaches to Neuropsychological Assessment</b> (Edited by Goldstein and Incagnoli). 
 
 **Lesion studies**
 
