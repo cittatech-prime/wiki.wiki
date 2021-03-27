@@ -4,11 +4,16 @@ The neuropsychological framework for cognition is arguably the major research pa
 
 <i>Cognitive functions</i> are "the mental action or process of acquiring knowledge and understanding through thought, experience, and the senses" (Oxford dictionary). There is a fundamental, <b>ontological</b> problem with defining cognitive functions. Here we mean the strong definition of ontology, identifying the true causal structure. (This is opposed to the more common use in biology, which is some conceptual construct that may not be well-grounded in reality.)
 
-<i>Neuropsychology</i> is a psychology paradigm that <i>attempts</i> to link cognitive functions to biology. 
+<i>Neuropsychology</i> is a psychology paradigm that <i>attempts</i> to link cognitive functions to biology. It has been linked to ancient origins and Gall's practice of phrenology. ..
 
 **Practice of Neuropsychology**
 
-The primary reference for this is the 1997 <b>Contemporary Approaches to Neuropsychological Assessment</b> (Edited by Goldstein and Incagnoli). The book is a comprehensive review of the history and current issues with practice c. 1997. It reviews the two major neuropsychology test batteries: Luria-Nebraska and Halstead-Reitan, and fixed vs individualized (aka adaptive, flexible, process approach) testing. 
+The primary reference for this is the 1997 <i>Contemporary Approaches to Neuropsychological Assessment</i> (Edited by Goldstein and Incagnoli). The book is a comprehensive review of the history and current issues with practice c. 1997. Major themes are: qualitative vs quantitative and fixed vs flexible (aka process theory) assessments, and modular vs distributed (holistic brain) systems. These topics are necessarily independent. 
+
+
+It reviews the two major neuropsychology test batteries: Luria-Nebraska and Halstead-Reitan, and fixed vs individualized (aka adaptive, flexible, process approach) testing. 
+
+Qualitative vs quantitative debates date back to 1940s, with another peak in 1980s with the process method. 
 
 **Lesion studies**
 
